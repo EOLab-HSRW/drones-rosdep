@@ -1,0 +1,5 @@
+eolab-drones-rosdep (0.1.0-1) stable; urgency=medium
+
+  * Initial release of EOLab drones rosdep rules.
+
+ -- Harley Lara <contact@harleylara.com>  Sun, 28 Jun 2026 06:07:00 +0200

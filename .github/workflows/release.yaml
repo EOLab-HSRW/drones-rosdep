@@ -1,0 +1,45 @@
+# .github/workflows/release.yaml
+name: Release Debian package and APT repo
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+concurrency:
+  group: eolab-drones-rosdep-release
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: EOLab-HSRW/drones-workflows/.github/workflows/deb-apt-release.yaml@main
+    with:
+      tag_prefix: "v"
+
+      # Ubuntu suites, not ROS distributions.
+      suites: "jammy noble"
+
+      component: "main"
+
+      # The package itself is Architecture: all, but the APT repo should expose
+      # indexes for real client architectures.
+      arches: "amd64 arm64"
+
+      stable_asset_name: "eolab-drones-rosdep_latest.deb"
+      origin: "EOLab HSRW"
+      label: "EOLab Drones"
+      description: "APT repository for EOLab drone rosdep rules"
+
+      publish_release: true
+      publish_pages: true
+      publish_branch: "gh-pages"
+      runs_on: "ubuntu-22.04"
+      out_dir: "public"
+
+    secrets:
+      apt_gpg_private_key: ${{ secrets.APT_GPG_PRIVATE_KEY }}
+      apt_gpg_passphrase: ${{ secrets.APT_GPG_PASSPHRASE }}

@@ -1,0 +1,18 @@
+Source: eolab-drones-rosdep
+Section: misc
+Priority: optional
+Maintainer: Harley Lara <contact@harleylara.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/EOLab-HSRW/drones-rosdep
+
+Package: eolab-drones-rosdep
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: python3-rosdep
+Description: EOLab drone rosdep rules
+ Custom rosdep rules for EOLab drone-related ROS 2 workspaces.
+ .
+ This package installs EOLab rosdep rule data and registers it with
+ /etc/ros/rosdep/sources.list.d.

@@ -1,0 +1,2 @@
+rosdep/eolab-drones.yaml usr/share/eolab-drones-rosdep/
+rosdep/30-eolab-drones.list usr/share/eolab-drones-rosdep/

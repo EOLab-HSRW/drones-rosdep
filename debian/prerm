@@ -1,0 +1,25 @@
+#!/bin/sh
+set -e
+
+LIST_FILE="/etc/ros/rosdep/sources.list.d/30-eolab-drones.list"
+PACKAGE_LIST="/usr/share/eolab-drones-rosdep/30-eolab-drones.list"
+
+log() {
+  echo "eolab-drones-rosdep: $*" >&2
+}
+
+case "$1" in
+  remove|deconfigure)
+    if [ -e "$LIST_FILE" ] && [ -e "$PACKAGE_LIST" ] && cmp -s "$LIST_FILE" "$PACKAGE_LIST"; then
+      rm -f "$LIST_FILE"
+      log "removed rosdep source: $LIST_FILE"
+      log "recommended next step, as your normal user: rosdep update"
+    elif [ -e "$LIST_FILE" ]; then
+      log "leaving modified rosdep source untouched: $LIST_FILE"
+    fi
+    ;;
+esac
+
+#DEBHELPER#
+
+exit 0

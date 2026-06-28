@@ -1,0 +1,39 @@
+#!/bin/sh
+set -e
+
+LIST_DIR="/etc/ros/rosdep/sources.list.d"
+LIST_FILE="$LIST_DIR/30-eolab-drones.list"
+PACKAGE_LIST="/usr/share/eolab-drones-rosdep/30-eolab-drones.list"
+DEFAULT_LIST="/etc/ros/rosdep/sources.list.d/20-default.list"
+
+log() {
+  echo "eolab-drones-rosdep: $*" >&2
+}
+
+case "$1" in
+  configure)
+    mkdir -p "$LIST_DIR"
+
+    if [ ! -e "$LIST_FILE" ] || cmp -s "$LIST_FILE" "$PACKAGE_LIST"; then
+      cp "$PACKAGE_LIST" "$LIST_FILE"
+      log "registered rosdep source: $LIST_FILE"
+    else
+      log "not overwriting modified rosdep source: $LIST_FILE"
+      log "package version is available at: $PACKAGE_LIST"
+    fi
+
+    if ! command -v rosdep >/dev/null 2>&1; then
+      log "rosdep is not installed. Recommended: sudo apt install python3-rosdep"
+    elif [ ! -f "$DEFAULT_LIST" ]; then
+      log "rosdep appears uninitialized; default source list is missing:"
+      log "  $DEFAULT_LIST"
+      log "recommended next step: sudo rosdep init"
+    fi
+
+    log "recommended next step, as your normal user: rosdep update"
+    ;;
+esac
+
+#DEBHELPER#
+
+exit 0

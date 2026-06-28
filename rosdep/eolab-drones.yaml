@@ -1,0 +1,4 @@
+eolab_drones:
+  ubuntu:
+    pip:
+      packages: [eolab-drones]
