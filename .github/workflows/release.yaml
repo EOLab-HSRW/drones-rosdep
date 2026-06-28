@@ -41,5 +41,5 @@ jobs:
       out_dir: "public"
 
     secrets:
-      apt_gpg_private_key: ${{ secrets.APT_GPG_PRIVATE_KEY }}
+      apt_gpg_private_key: ${{ secrets.DRONES_GPG_PRIVATE_KEY }}
       apt_gpg_passphrase: ${{ secrets.APT_GPG_PASSPHRASE }}
