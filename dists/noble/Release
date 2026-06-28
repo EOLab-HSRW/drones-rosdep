@@ -1,0 +1,32 @@
+Architectures: amd64 arm64
+Codename: noble
+Components: main
+Date: Sun, 28 Jun 2026 04:35:34 +0000
+Description: APT repository for EOLab drone rosdep rules
+Label: EOLab Drones
+Origin: EOLab HSRW
+Suite: noble
+MD5Sum:
+ c62edf9ee2c3f9bddbcacd306ecc8b54              207 Release
+ 5a152a50021d59d417425b59468179bf              680 main/binary-amd64/Packages
+ ab982cc76b9f544a91e96c93738ffbb8              467 main/binary-amd64/Packages.gz
+ 5a152a50021d59d417425b59468179bf              680 main/binary-arm64/Packages
+ ab982cc76b9f544a91e96c93738ffbb8              467 main/binary-arm64/Packages.gz
+SHA1:
+ 87a172e379cbe471f8ec6a00a352ab6d7b8e0ebe              207 Release
+ 7de72be8c1877c258462851e42c67dece93bafc3              680 main/binary-amd64/Packages
+ 7d1f15e4d77c23f744d6146ddb2347f42c6fae3a              467 main/binary-amd64/Packages.gz
+ 7de72be8c1877c258462851e42c67dece93bafc3              680 main/binary-arm64/Packages
+ 7d1f15e4d77c23f744d6146ddb2347f42c6fae3a              467 main/binary-arm64/Packages.gz
+SHA256:
+ 807c7a606007ea6cda9a3b20a6e1fd380183abc98b7a3b13922b73986d8e1551              207 Release
+ 257ae7c01062abd6176d16ff538a5982592605c44c92e4d62c296a56a19eb084              680 main/binary-amd64/Packages
+ b73352c50c4d5593c32122f9c3d3f645899529889cb8004c3b2da4ec68975a0e              467 main/binary-amd64/Packages.gz
+ 257ae7c01062abd6176d16ff538a5982592605c44c92e4d62c296a56a19eb084              680 main/binary-arm64/Packages
+ b73352c50c4d5593c32122f9c3d3f645899529889cb8004c3b2da4ec68975a0e              467 main/binary-arm64/Packages.gz
+SHA512:
+ 2a6f881aa7da69b3ca4a5b11390ea94e0ad5aa9c0caaae842c908da73251b9ee3ed670da5fc0fd56826c933fbc22e4ac037741a0a2a0f4d015e3ba59d0d3c04c              207 Release
+ 3c1ae60ec177604033f41e7f6728fa7f80cad56587cf32df3118c354f185d3614875a961a088e3e5473a61983cbf4f26576b1a91c3d96b92ea8988e8a8606bd6              680 main/binary-amd64/Packages
+ a1656406e34a7203831a4029d7e216c4dcbdaf5a15816d49a69d4a660ac653320686ad0da57e07cc16f60488b48b7bb02d8b248853f2b5f73fd8010a0bcce058              467 main/binary-amd64/Packages.gz
+ 3c1ae60ec177604033f41e7f6728fa7f80cad56587cf32df3118c354f185d3614875a961a088e3e5473a61983cbf4f26576b1a91c3d96b92ea8988e8a8606bd6              680 main/binary-arm64/Packages
+ a1656406e34a7203831a4029d7e216c4dcbdaf5a15816d49a69d4a660ac653320686ad0da57e07cc16f60488b48b7bb02d8b248853f2b5f73fd8010a0bcce058              467 main/binary-arm64/Packages.gz

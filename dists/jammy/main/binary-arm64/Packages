@@ -1,0 +1,20 @@
+Package: eolab-drones-rosdep
+Version: 0.1.0-1
+Architecture: all
+Maintainer: Harley Lara <contact@harleylara.com>
+Installed-Size: 13
+Recommends: python3-rosdep
+Filename: pool/main/eolab-drones-rosdep_0.1.0-1_all.deb
+Size: 1888
+MD5sum: a6aca16c566a107d38a7c875ed1cf59c
+SHA1: addd037d3f396591cc02dd3985890700a2f38071
+SHA256: 61027ba4e74ecbfdfd7f2939e72e5941427eb429d759101fd05ead47527e666b
+Section: misc
+Priority: optional
+Homepage: https://github.com/EOLab-HSRW/drones-rosdep
+Description: EOLab drone rosdep rules
+ Custom rosdep rules for EOLab drone-related ROS 2 workspaces.
+ .
+ This package installs EOLab rosdep rule data and registers it with
+ /etc/ros/rosdep/sources.list.d.
+
